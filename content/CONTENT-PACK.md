@@ -1,6 +1,6 @@
 # AI Engineer Mission Map: content pack
 
-Version 2026.12.14.1953 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.21.0403 · 21 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
@@ -522,6 +522,7 @@ Done when: Answer 10 questions on Discord, run one study session for your group,
 
 ## Career guidance Shorts
 
+- [Why Twitter (X) matters in hiring now?](https://www.youtube.com/shorts/-LHew3fMl70)
 - [2027 Layoffs: Think Before You Take any Debt](https://www.youtube.com/shorts/mcS0smQHxww)
 - [Skills alone won't get you HIRED!](https://www.youtube.com/shorts/SJeFX5ypW2g)
 - [How can freshers break into Swiggy?](https://www.youtube.com/shorts/OVuOPNQk4MQ)
@@ -531,7 +532,6 @@ Done when: Answer 10 questions on Discord, run one study session for your group,
 - [The one thing that decides your coding interview](https://www.youtube.com/shorts/gaATwH58LCE)
 - [Some freshers are moving faster than senior engineers right now](https://www.youtube.com/shorts/DmvXzQ2w7p8)
 - [LeetCode Is Dead For AI Hiring. Here's What Replaced It.](https://www.youtube.com/shorts/FHj9smIRM58)
-- [What Top AI Companies Really Look For When Hiring](https://www.youtube.com/shorts/g1qaqnA8PSI)
 
 ## Optional specializations
 
